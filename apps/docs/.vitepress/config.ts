@@ -6,6 +6,10 @@ export default defineConfig({
   title: 'Wayglass',
   description: 'A design language for operational awareness.',
   cleanUrls: true,
+  // The site renders in Wayglass Dark only. Without this, VitePress follows the visitor's light
+  // system preference and puts its light palette on the dark page, which makes buttons and code
+  // samples unreadable. Offer a light mode only together with the Wayglass Light theme.
+  appearance: 'force-dark',
   sitemap: {
     hostname: CANONICAL_ORIGIN,
   },

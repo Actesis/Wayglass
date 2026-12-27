@@ -76,6 +76,33 @@ test('hydrates documentation with its canonical URL and enforced CSP', async ({ 
   expect(violations.some((value) => value.startsWith('img-src'))).toBe(true);
 });
 
+for (const colorScheme of ['light', 'dark'] as const) {
+  test(`keeps documentation readable when the system prefers ${colorScheme}`, async ({ page }) => {
+    await page.emulateMedia({ colorScheme, reducedMotion: 'reduce' });
+    // A preference saved while the site still offered a light mode must not bring it back.
+    await page.addInitScript(() => localStorage.setItem('vitepress-theme-appearance', 'light'));
+    const contrastFailures = async () => {
+      const { violations } = await new AxeBuilder({ page }).withRules(['color-contrast']).analyze();
+      return violations.flatMap(({ nodes }) => nodes.map(({ html }) => html));
+    };
+
+    for (const path of ['/', '/guides/installation', '/components/button', '/data/data-table']) {
+      await page.goto(path);
+      expect(await contrastFailures(), path).toEqual([]);
+    }
+
+    await page.goto('/');
+    for (const button of await page.locator('.VPHero .VPButton').all()) {
+      await button.hover();
+      // Wait out the theme's color transition so the settled hover colors are measured.
+      await button.evaluate((element) =>
+        Promise.all(element.getAnimations().map(({ finished }) => finished)),
+      );
+      expect(await contrastFailures(), `hover: ${await button.textContent()}`).toEqual([]);
+    }
+  });
+}
+
 test('loads the Storybook manager and a same-origin preview', async ({ page }) => {
   const assertNoExternalRequests = rejectExternalRuntimeRequests(page);
   const response = await page.goto('/storybook/');

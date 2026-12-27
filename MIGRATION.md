@@ -1,6 +1,15 @@
 # Migration guidance
 
-Wayglass has no prior public release, so the initial release has no consumer migration path.
+The first public release was `0.1.0`, so it has no consumer migration path.
+
+## `0.1.0` to `0.1.1`
+
+No API changed, and most applications need no change. A grid or flex container that your application
+authors now sees the real minimum width of Wayglass content. If a data table sits directly in your
+own `1fr` grid track, use `minmax(0, 1fr)` or give the item `min-inline-size: 0`. See the
+[0.1.1 release notes](https://wayglass.hoagsoftworks.com/maintenance/release-0.1.1).
+
+## What each release documents
 
 Every later release with a consumer-visible change must document:
 
