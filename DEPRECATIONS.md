@@ -1,6 +1,6 @@
 # Deprecations
 
-Wayglass currently has no deprecated public API because no public version has been released.
+Wayglass currently has no deprecated public API.
 
 Future deprecations must name the affected package and symbol, the first deprecated version, the
 supported replacement, migration guidance, and the earliest permitted removal version. A warning

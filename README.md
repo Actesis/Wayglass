@@ -3,6 +3,29 @@
 Wayglass is a design language for operational awareness. It helps people understand what a system is
 doing, what changed, what needs attention, and what they can do next.
 
+Wayglass is available on npm as an early, pre-1.0 release:
+
+```bash
+npm install @wayglass/elements @wayglass/tokens @wayglass/themes
+```
+
+- [Installation](https://wayglass.hoagsoftworks.com/guides/installation), including styles, element
+  registration, and [React bindings](https://wayglass.hoagsoftworks.com/frameworks/react)
+- [Documentation](https://wayglass.hoagsoftworks.com) and
+  [Storybook](https://wayglass.hoagsoftworks.com/storybook/)
+- [Changelog](./CHANGELOG.md) for released versions and what changed
+
+| Package                                                                  | Purpose                                         |
+| ------------------------------------------------------------------------ | ----------------------------------------------- |
+| [`@wayglass/elements`](https://www.npmjs.com/package/@wayglass/elements) | Framework-neutral Custom Elements               |
+| [`@wayglass/react`](https://www.npmjs.com/package/@wayglass/react)       | Typed React 19 bindings                         |
+| [`@wayglass/tokens`](https://www.npmjs.com/package/@wayglass/tokens)     | Design tokens as CSS, JSON, and TypeScript      |
+| [`@wayglass/themes`](https://www.npmjs.com/package/@wayglass/themes)     | Official themes and density modes               |
+| [`@wayglass/core`](https://www.npmjs.com/package/@wayglass/core)         | Framework-neutral state semantics and utilities |
+| [`@wayglass/icons`](https://www.npmjs.com/package/@wayglass/icons)       | Optional icons                                  |
+
+## Project status
+
 The Phase 0 foundations, Phase 1 domain-neutral vertical slice, Phase 2 core system, Phase 3
 operational components, Phase 4 reference domains, and Phase 5 ecosystem roadmap are complete.
 Framework-neutral Custom Elements, typed React wrappers, and production-backed Storybook fixtures
@@ -11,10 +34,8 @@ telemetry data, status and temporal collections, filter and command compositions
 operational tables. The integrated Operational Activity workspace has equivalent Vanilla and React
 routes, while Cedar House, Northline Cold Storage, and Harbor Lab provide isolated domain proofs.
 Accessibility, responsive behavior, visual states, performance bounds, and supported-browser
-behavior are recorded in phase-specific validation matrices. Wayglass is licensed under Apache-2.0.
-The `@wayglass` npm organization and planned documentation origin at
-[`wayglass.hoagsoftworks.com`](https://wayglass.hoagsoftworks.com) are confirmed; all packages
-remain private until a separate release proposal is approved.
+behavior are recorded in phase-specific validation matrices. Phase 6 covers the public release and
+the feedback that follows it.
 
 ## Governing documents
 
@@ -28,14 +49,15 @@ Accessibility, legal, safety, and security requirements override that order wher
 
 Supporting foundations:
 
-- [`docs/phase-6.md`](./docs/phase-6.md) proposes the real-world application, v1 scope, initial npm
-  release, documentation delivery, and feedback sequence without authorizing implementation.
+- [`docs/phase-6.md`](./docs/phase-6.md) defines the v1 scope, initial npm release, documentation
+  delivery, and external feedback sequence.
+- [`docs/governance/npm-release-workflow.md`](./docs/governance/npm-release-workflow.md) describes
+  how a version reaches npm.
 - [`docs/phase-5.md`](./docs/phase-5.md) defines the completed gated ecosystem roadmap for release
   governance, application guidance, token interchange, charts, icon and design tooling, Home
   Assistant, and demand-driven framework wrappers.
-- [`docs/phase-5-roadmap-disposition.md`](./docs/phase-5-roadmap-disposition.md) closes Phase 5 with
-  private packages, undeployed documentation, and explicit real-world, release, deployment, and
-  support gates.
+- [`docs/phase-5-roadmap-disposition.md`](./docs/phase-5-roadmap-disposition.md) records how Phase 5
+  closed, before the first public release, and the gates it left for Phase 6.
 - [`docs/phase-4.md`](./docs/phase-4.md) maps the completed smart-home, operations-console, and
   AI-agent-supervision reference applications to their common acceptance criteria.
 - [`docs/phase-4-roadmap-disposition.md`](./docs/phase-4-roadmap-disposition.md) closes Phase 4 and

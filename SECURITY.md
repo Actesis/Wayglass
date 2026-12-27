@@ -2,9 +2,10 @@
 
 ## Supported versions
 
-No public Wayglass version exists yet. Each release record will name the exact supported package
-versions and known limitations. Unreleased branches and private candidates do not carry a public
-security-support promise.
+Wayglass is public on npm as a pre-1.0 release. The
+[changelog](https://wayglass.hoagsoftworks.com/maintenance/changelog) lists the released versions,
+and each release record names its package versions and known limitations. Unreleased branches and
+release candidates do not carry a public security-support promise.
 
 ## Reporting a vulnerability
 

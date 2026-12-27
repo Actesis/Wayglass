@@ -1,7 +1,8 @@
 # Contributing to Wayglass
 
-Wayglass is licensed under the Apache License, Version 2.0. The project remains pre-release and all
-npm packages remain private until release governance is approved. Contributions intentionally
+Wayglass is licensed under the Apache License, Version 2.0. The project is pre-1.0, and its packages
+are public on npm. Merging a change does not publish it; releases follow the
+[npm release workflow](./docs/governance/npm-release-workflow.md). Contributions intentionally
 submitted for inclusion are licensed under Apache-2.0 as described in `LICENSE`.
 
 ## Before making a change

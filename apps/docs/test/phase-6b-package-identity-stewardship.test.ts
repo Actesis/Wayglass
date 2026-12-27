@@ -95,7 +95,7 @@ describe('Phase 6B package identity and stewardship', () => {
 
   it('establishes shared changelog, migration, deprecation, security, support, and release notes', () => {
     expect(read('CHANGELOG.md')).toMatch(/## Unreleased/);
-    expect(read('MIGRATION.md')).toMatch(/no prior public release/i);
+    expect(read('MIGRATION.md')).toMatch(/first public release was `0\.1\.0`/);
     expect(read('DEPRECATIONS.md')).toMatch(/no deprecated public API/i);
     expect(read('SECURITY.md')).toMatch(/Report a vulnerability/);
     expect(read('SECURITY.md')).toMatch(/prerequisite/);

@@ -8,6 +8,13 @@
   --vp-c-text-1: var(--wg-color-semantic-text-primary);
   --vp-c-text-2: var(--wg-color-semantic-text-secondary);
   --vp-c-text-3: var(--wg-color-semantic-text-secondary);
+  /* VitePress pairs white text with the brand colors, which fails contrast on hover and press. */
+  --vp-button-brand-text: var(--wg-component-button-color-text);
+  --vp-button-brand-bg: var(--wg-component-button-color-background);
+  --vp-button-brand-hover-text: var(--wg-component-button-color-text);
+  --vp-button-brand-hover-bg: var(--wg-component-button-color-background-hover);
+  --vp-button-brand-active-text: var(--wg-component-button-color-text);
+  --vp-button-brand-active-bg: var(--wg-component-button-color-background-hover);
   --vp-code-color: var(--wg-color-semantic-text-primary);
   --vp-font-family-base: var(--wg-typography-family-body);
   --vp-font-family-mono: var(--wg-typography-family-numeric);

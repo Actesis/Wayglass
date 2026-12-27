@@ -58,10 +58,10 @@ describe('Phase 6B support-claim disposition', () => {
     }
   });
 
-  it('records acceptance without activating private-candidate support', () => {
+  it('records acceptance and carries the matrix into the public releases', () => {
     expect(disposition).toContain('**Status:** Accepted by the project owner');
-    expect(support).toContain('## Initial `0.1.0` candidate matrix');
-    expect(support).toContain('This matrix is not active support while packages remain private');
+    expect(support).toContain('## `0.1.x` support matrix');
+    expect(support).toMatch(/without\s+widening any claim/);
     expect(audit).toContain('Support-claim disposition — complete');
     expect(audit).toMatch(
       /10\. Complete assistive-technology evidence or narrow claims\s*\| Complete/,
